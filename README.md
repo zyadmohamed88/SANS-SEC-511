@@ -1,109 +1,174 @@
-# SANS SEC511: Continuous Monitoring and Security Operations (GIAC GMON)
+<div align="center">
 
-Organized course archive for **SANS SEC511** containing the split course books (`SEC511.1`–`SEC511.5`), course workbook & index (`SEC511.W`, `SEC511_Index`), original Word study notes (`.docx`), and styled PDF editions (`SANS_SEC_511.X_Notes.pdf`).
+# SANS SEC511 — Continuous Monitoring & Security Operations
+
+**GIAC GMON Study Archive · Split Course Books, Workbook & Bilingual Visual Playbooks**
+
+> *"Prevention is ideal, but detection is a must."*
+
+![Track](https://img.shields.io/badge/SANS-SEC511-0D1321?style=flat-square)
+![Certification](https://img.shields.io/badge/GIAC-GMON-12B5A6?style=flat-square)
+![Books](https://img.shields.io/badge/Course_Books-5_%2B_Workbook-3D5AFE?style=flat-square)
+![Playbooks](https://img.shields.io/badge/Study_Notes-213_Formatted_Pages-FF9F1C?style=flat-square)
+![Notes](https://img.shields.io/badge/Visual_Notes-362_Captures_(EN%2FAR)-161E33?style=flat-square)
+
+</div>
+
+---
+
+## Overview
+
+A structured study repository for **SANS SEC511: Continuous Monitoring and Security Operations (GIAC GMON)**, organizing the full curriculum into modular directories:
+
+- **Course Books (`SEC511.1` – `SEC511.5`)** — Individual PDF books split by domain (`962` pages total).
+- **Lab Workbook & Course Index** — Dedicated reference volume (`390`-page Workbook + `17`-page Index).
+- **Study Playbooks (`SANS_SEC_511.X_Notes.pdf`)** — Custom A4 study guides (`213` pages total) featuring cover summaries, module syllabi, embedded PDF bookmarks, course slide captures, architecture diagrams, and bilingual Arabic/English explanations.
+- **Source Word Notebooks (`SANS_SEC_511.X_Notes.docx`)** — Original editable `.docx` study files (`362` total visuals).
+
+---
+
+## Course Books & Study Notes
+
+| # | Domain | Course Book (PDF) | Study Playbook (PDF) | Word Notes (`.docx`) | Coverage |
+| :-: | :--- | :--- | :--- | :--- | :--- |
+| **01** | **Current State Assessment & Security Architecture** | [SEC511.1 PDF](01_Current_State_Assessment_and_Security_Architecture/SEC511.1_Current_State_Assessment_and_Security_Architecture.pdf) *(186 pp · 14.84 MB)* | [Notes PDF](01_Current_State_Assessment_and_Security_Architecture/SANS_SEC_511.1_Notes.pdf) *(29 pp · 2.89 MB)* | [Notes DOCX](01_Current_State_Assessment_and_Security_Architecture/SANS_SEC_511.1_Notes.docx) *(3.64 MB)* | 15 Modules · 54 Visuals |
+| **02** | **Network Security Architecture** | [SEC511.2 PDF](02_Network_Security_Architecture/SEC511.2_Network_Security_Architecture.pdf) *(171 pp · 9.48 MB)* | [Notes PDF](02_Network_Security_Architecture/SANS_SEC_511.2_Notes.pdf) *(88 pp · 5.01 MB)* | [Notes DOCX](02_Network_Security_Architecture/SANS_SEC_511.2_Notes.docx) *(6.02 MB)* | 16 Modules · 153 Visuals |
+| **03** | **Network Security Monitoring** | [SEC511.3 PDF](03_Network_Security_Monitoring/SEC511.3_Network_Security_Monitoring.pdf) *(202 pp · 13.85 MB)* | [Notes PDF](03_Network_Security_Monitoring/SANS_SEC_511.3_Notes.pdf) *(39 pp · 3.64 MB)* | [Notes DOCX](03_Network_Security_Monitoring/SANS_SEC_511.3_Notes.docx) *(4.16 MB)* | 14 Modules · 56 Visuals |
+| **04** | **Endpoint Security Architecture** | [SEC511.4 PDF](04_Endpoint_Security_Architecture/SEC511.4_Endpoint_Security_Architecture.pdf) *(209 pp · 7.98 MB)* | [Notes PDF](04_Endpoint_Security_Architecture/SANS_SEC_511.4_Notes.pdf) *(40 pp · 4.02 MB)* | [Notes DOCX](04_Endpoint_Security_Architecture/SANS_SEC_511.4_Notes.docx) *(4.55 MB)* | 12 Modules · 79 Visuals |
+| **05** | **Automation & Continuous Security Monitoring** | [SEC511.5 PDF](05_Automation_and_Continuous_Security_Monitoring/SEC511.5_Automation_and_Continuous_Security_Monitoring.pdf) *(194 pp · 17.30 MB)* | [Notes PDF](05_Automation_and_Continuous_Security_Monitoring/SANS_SEC_511.5_Notes.pdf) *(17 pp · 1.31 MB)* | [Notes DOCX](05_Automation_and_Continuous_Security_Monitoring/SANS_SEC_511.5_Notes.docx) *(1.39 MB)* | 10 Modules · 20 Visuals |
+| **06** | **Workbook & Index** | [Workbook PDF](06_Workbook_and_Index/SEC511.W_Workbook.pdf) *(390 pp · 22.87 MB)* | [Course Index PDF](06_Workbook_and_Index/SEC511_Index.pdf) *(17 pp · 0.68 MB)* | — | Hands-on Labs & Index |
+
+---
+
+## Syllabus Breakdown
+
+<details>
+<summary><strong>Book 01 — Current State Assessment & Security Architecture</strong> (15 Modules · 186 Pages)</summary>
+
+1. Course Overview
+2. Current State Assessment
+3. Adversarial Dominance
+4. Traditional Attack Techniques
+5. Traditional Cyber Defense
+6. **LAB:** Detecting Traditional Attack Techniques
+7. Modern Attack Techniques
+8. Post-Exploitation
+9. Modern Cyber Defense Principles
+10. **LAB:** Detecting Modern Attack Techniques
+11. Threat Informed Defense
+12. Cloud Security Stack
+13. MITRE ATT&CK Cloud Security Mappings
+14. AWS Security Stack
+15. 511.1 Summary & Elastic Stack Egress Lab
+
+</details>
+
+<details>
+<summary><strong>Book 02 — Network Security Architecture</strong> (16 Modules · 171 Pages)</summary>
+
+1. Network Security Architecture
+2. Edge Security Services
+3. Routers and L3 Boundary Protection
+4. L3/4 Firewalls and Network Protection
+5. Web Application Firewalls & ModSecurity Lab
+6. Encryption and TLS Inspection
+7. **LAB:** Decrypting TLS with Wireshark
+8. Secure Web Gateways
+9. Network Intrusion Detection Systems
+10. Network Intrusion Prevention Systems
+11. Layer 7 and Next-Generation Firewalls
+12. **LAB:** Protocol Inspection & Malware Detonation
+13. Adversary Deception Devices
+14. Switches / (P)VLAN Security
+15. DNS Architecture and Encryption
+16. Section 2 Review & Honeytokens Lab
+
+</details>
+
+<details>
+<summary><strong>Book 03 — Network Security Monitoring</strong> (14 Modules · 202 Pages)</summary>
+
+1. Network Security Monitoring Overview
+2. The NSM Toolbox
+3. SIEM + Elastic Stack
+4. **LAB:** Pcap Strings and Carving with Zeek
+5. NIDS Design & NSM Data Sources
+6. Cloud NSM: Network Visibility
+7. **LAB:** Security Onion Service-Side Analysis
+8. Practical NSM Issues
+9. Entropy and `freq.py`
+10. Tracking `.EXEs` & Wireshark Merlin Lab
+11. Identifying Command and Control Traffic
+12. Tracking User Agents
+13. C2 via HTTPS & TLS Certificates
+14. Cobalt Strike & Certificate Analysis Lab
+
+</details>
+
+<details>
+<summary><strong>Book 04 — Endpoint Security Architecture</strong> (12 Modules · 209 Pages)</summary>
+
+1. Endpoint Security Architecture Overview
+2. Microsoft Defender for Cloud & Servers
+3. Endpoint Protection Platforms (EPP) & EDR
+4. Microsoft Defender for Endpoint
+5. Endpoint Monitoring and Sysmon + Lab
+6. Application Control & AppLocker Lab
+7. Defending Identity and Access & Autoruns Lab
+8. Privilege Monitoring & Privilege Reduction
+9. Legacy Authentication & AuthN / Azure AD
+10. Advanced Authentication Attacks
+11. Secure Baseline & Cloud Config Management
+12. Section 4 Summary & Merlin Sysmon Lab
+
+</details>
+
+<details>
+<summary><strong>Book 05 — Automation & Continuous Security Monitoring</strong> (10 Modules · 194 Pages)</summary>
+
+1. Continuous Security Monitoring Overview
+2. Winning CSM Techniques
+3. Host and Service Discovery & Inventory Lab
+4. Passive OS Detection & Vulnerability Scanning
+5. Monitoring Patching & Service Logs
+6. Monitoring Change to Devices & Firewall Logs
+7. Number Six vs. GALACTICA & Event Logs Lab
+8. Detecting Lateral Movement
+9. Scripting and Automation
+10. Security Operations Center & DoH Lab
+
+</details>
 
 ---
 
 ## Repository Structure
 
 ```text
-.
+SANS-SEC-511/
 ├── 01_Current_State_Assessment_and_Security_Architecture/
 │   ├── SEC511.1_Current_State_Assessment_and_Security_Architecture.pdf
-│   ├── SANS_SEC_511.1_Notes.docx
-│   └── SANS_SEC_511.1_Notes.pdf
+│   ├── SANS_SEC_511.1_Notes.pdf
+│   └── SANS_SEC_511.1_Notes.docx
 ├── 02_Network_Security_Architecture/
 │   ├── SEC511.2_Network_Security_Architecture.pdf
-│   ├── SANS_SEC_511.2_Notes.docx
-│   └── SANS_SEC_511.2_Notes.pdf
+│   ├── SANS_SEC_511.2_Notes.pdf
+│   └── SANS_SEC_511.2_Notes.docx
 ├── 03_Network_Security_Monitoring/
 │   ├── SEC511.3_Network_Security_Monitoring.pdf
-│   ├── SANS_SEC_511.3_Notes.docx
-│   └── SANS_SEC_511.3_Notes.pdf
+│   ├── SANS_SEC_511.3_Notes.pdf
+│   └── SANS_SEC_511.3_Notes.docx
 ├── 04_Endpoint_Security_Architecture/
 │   ├── SEC511.4_Endpoint_Security_Architecture.pdf
-│   ├── SANS_SEC_511.4_Notes.docx
-│   └── SANS_SEC_511.4_Notes.pdf
+│   ├── SANS_SEC_511.4_Notes.pdf
+│   └── SANS_SEC_511.4_Notes.docx
 ├── 05_Automation_and_Continuous_Security_Monitoring/
 │   ├── SEC511.5_Automation_and_Continuous_Security_Monitoring.pdf
-│   ├── SANS_SEC_511.5_Notes.docx
-│   └── SANS_SEC_511.5_Notes.pdf
+│   ├── SANS_SEC_511.5_Notes.pdf
+│   └── SANS_SEC_511.5_Notes.docx
 ├── 06_Workbook_and_Index/
 │   ├── SEC511.W_Workbook.pdf
 │   └── SEC511_Index.pdf
 ├── .gitattributes
 ├── .gitignore
 └── README.md
-```
-
----
-
-## Course Books & Study Notes Inventory
-
-| Part | Book PDF | Notes (Word) | Styled Notes (PDF) | Notes Coverage |
-| :--- | :--- | :--- | :--- | :--- |
-| **01 — Current State Assessment & Security Architecture** | [SEC511.1](01_Current_State_Assessment_and_Security_Architecture/SEC511.1_Current_State_Assessment_and_Security_Architecture.pdf) (186 pages, 14.84 MB) | [SANS_SEC_511.1_Notes.docx](01_Current_State_Assessment_and_Security_Architecture/SANS_SEC_511.1_Notes.docx) (3.64 MB) | [SANS_SEC_511.1_Notes.pdf](01_Current_State_Assessment_and_Security_Architecture/SANS_SEC_511.1_Notes.pdf) (29 pages, 2.89 MB) | 15 modules, 3 parts, 32 slides, 17 Arabic notes, 5 diagrams (54 visuals) |
-| **02 — Network Security Architecture** | [SEC511.2](02_Network_Security_Architecture/SEC511.2_Network_Security_Architecture.pdf) (171 pages, 9.48 MB) | [SANS_SEC_511.2_Notes.docx](02_Network_Security_Architecture/SANS_SEC_511.2_Notes.docx) (6.02 MB) | [SANS_SEC_511.2_Notes.pdf](02_Network_Security_Architecture/SANS_SEC_511.2_Notes.pdf) (88 pages, 5.01 MB) | 16 modules, 4 parts, 35 slides, 116 Arabic notes, 2 diagrams (153 visuals) |
-| **03 — Network Security Monitoring** | [SEC511.3](03_Network_Security_Monitoring/SEC511.3_Network_Security_Monitoring.pdf) (202 pages, 13.85 MB) | [SANS_SEC_511.3_Notes.docx](03_Network_Security_Monitoring/SANS_SEC_511.3_Notes.docx) (4.16 MB) | [SANS_SEC_511.3_Notes.pdf](03_Network_Security_Monitoring/SANS_SEC_511.3_Notes.pdf) (39 pages, 3.64 MB) | 14 modules, 5 parts, 28 slides, 23 Arabic notes, 5 diagrams (56 visuals) |
-| **04 — Endpoint Security Architecture** | [SEC511.4](04_Endpoint_Security_Architecture/SEC511.4_Endpoint_Security_Architecture.pdf) (209 pages, 7.98 MB) | [SANS_SEC_511.4_Notes.docx](04_Endpoint_Security_Architecture/SANS_SEC_511.4_Notes.docx) (4.55 MB) | [SANS_SEC_511.4_Notes.pdf](04_Endpoint_Security_Architecture/SANS_SEC_511.4_Notes.pdf) (40 pages, 4.02 MB) | 12 modules, 4 parts, 30 slides, 47 Arabic notes, 2 diagrams (79 visuals) |
-| **05 — Automation & Continuous Security Monitoring** | [SEC511.5](05_Automation_and_Continuous_Security_Monitoring/SEC511.5_Automation_and_Continuous_Security_Monitoring.pdf) (194 pages, 17.30 MB) | [SANS_SEC_511.5_Notes.docx](05_Automation_and_Continuous_Security_Monitoring/SANS_SEC_511.5_Notes.docx) (1.39 MB) | [SANS_SEC_511.5_Notes.pdf](05_Automation_and_Continuous_Security_Monitoring/SANS_SEC_511.5_Notes.pdf) (17 pages, 1.31 MB) | 10 modules, 3 parts, 6 slides, 12 Arabic notes, 2 diagrams (20 visuals) |
-| **06 — Workbook & Index** | [SEC511.W_Workbook.pdf](06_Workbook_and_Index/SEC511.W_Workbook.pdf) (390 pages, 22.87 MB) / [SEC511_Index.pdf](06_Workbook_and_Index/SEC511_Index.pdf) (17 pages, 0.68 MB) | — | — | Complete lab workbook and course index |
-
----
-
-## Styled Notes Features
-
-Each `SANS_SEC_511.X_Notes.pdf` file includes:
-- Structured cover page with course branding, part syllabus grid, and key visual/module metrics
-- Table of Contents and embedded PDF outline bookmarks for quick navigation
-- Organized study parts/sessions containing slide captures, bilingual/Arabic explanation captures, and architecture diagrams
-- Summary sheet with metrics and direct study-session links
-
----
-
-## Study Reference Sessions
-
-### Book 1 — Current State Assessment & Security Architecture
-- Part 1 of 3: https://chatgpt.com/share/6a6e85eb-73b0-83ea-8978-9edca34ad476
-- Part 2 of 3: https://chatgpt.com/share/6a71f55b-dcec-83ea-8a1e-ab1a56bab87f
-- Part 3 of 3: https://chatgpt.com/share/6a722cb3-d490-83ea-9584-2cc8ab0ebb60
-
-### Book 2 — Network Security Architecture
-- Part 1 of 4: https://chatgpt.com/share/6a764306-73c8-83ea-a577-af0007573e65
-- Part 2 of 4: https://chatgpt.com/share/6a767770-75f8-83ea-a229-aad1ccbab562
-- Part 3 of 4: https://chatgpt.com/share/6af9e4d3-4b5c-83e9-91a9-1bc0b8e73f2b
-- Part 4 of 4: https://chatgpt.com/share/6afe3d67-54cc-83e9-9cdb-05e4ed6d0a9e
-
-### Book 3 — Network Security Monitoring
-- Study Part 1 of 5: https://chatgpt.com/share/6afe3caf-4454-83ea-9175-98fc9c2e27dd
-- Study Part 2 of 5: https://chatgpt.com/share/6aff8e93-9974-83ea-aa4e-23266a538267
-- Study Part 3 of 5: https://chatgpt.com/share/6b01d284-1318-83e8-9e84-53271d2d9ea6
-- Study Part 4 of 5: https://chatgpt.com/share/6b0591ff-bf3c-83ea-9d1e-b4869154e264
-- Study Part 5 of 5 (Session 1): https://chatgpt.com/share/6b05e83a-2720-83ea-ac09-69f227e672e8
-- Study Part 5 of 5 (Session 2): https://chatgpt.com/share/6b05f66d-8350-83ea-9314-dd0cecd00deb
-- Study Part 5 of 5 (Session 3): https://chatgpt.com/share/6b061d18-fc08-83ea-ae31-f4bf922b67a4
-
-### Book 4 — Endpoint Security Architecture
-- Study Session 1: https://chatgpt.com/share/6b078220-6894-83ea-86cd-7acccdca1217
-
-### Book 5 — Automation & Continuous Security Monitoring
-- Study Session 1 of 3: https://chatgpt.com/share/6b130911-b640-83e9-92ec-dc62cb642269
-- Study Session 2 of 3: https://chatgpt.com/share/6b132d6f-2344-83ea-b7f2-1705a69dc919
-- Study Session 3 of 3: https://chatgpt.com/share/6b135b22-5638-83ea-8b7f-9c6a7265840f
-
----
-
-## Notes for GitHub Hosting
-
-- `.gitignore` excludes the combined `SEC511.pdf` (114.47 MB, which exceeds GitHub's 100 MB per-file hard limit), the local design reference `ShopEasy_AWS_IAM_Playbook_MiniShop_Design.pdf`, and Office temporary lock files (`~$*`).
-- Every tracked file in `01_` through `06_` is under **25 MB** (largest file: `SEC511.W_Workbook.pdf` at `22.87 MB`), so no Git LFS setup is required.
-- `.gitattributes` marks `*.pdf` and `*.docx` as `binary`.
-
-### Push to GitHub
-
-Create an empty repository on GitHub (without initializing a README or `.gitignore` on GitHub), then run:
-
-```bash
-git remote add origin https://github.com/<your-username>/<your-repo>.git
-git push -u origin main
 ```
