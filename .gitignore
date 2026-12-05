@@ -1,0 +1,17 @@
+# Combined source PDF (114.47 MB — exceeds GitHub's 100 MB limit; split into folders 01_ through 06_)
+SEC511.pdf
+
+# Design style reference PDF (kept locally only)
+ShopEasy_AWS_IAM_Playbook_MiniShop_Design.pdf
+
+# Microsoft Office temporary lock / recovery files
+~$*
+*.tmp
+*.bak
+
+# OS and editor metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+__pycache__/
+*.pyc
